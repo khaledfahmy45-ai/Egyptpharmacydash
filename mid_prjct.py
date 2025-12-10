@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd 
 import plotly.express as px 
 st.set_page_config(layout='wide')
-df = pd.read_csv('D:/Data/Mid_Project/Data Set/medicines_data_updated_1.csv')
+df = pd.read_csv('medicines_data_updated_1.csv')
 mst_drg = df['Drugname'].value_counts().head(10).reset_index()
 cont = df.groupby(['Category', 'Region', 'Form', 'Company'])['Drugname'].count().reset_index()
 
